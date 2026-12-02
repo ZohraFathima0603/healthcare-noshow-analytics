@@ -1,6 +1,6 @@
 # 🏥 Healthcare Appointment No-Show & Clinic Capacity Optimization
 
-![Healthcare Appointment No-Show Dashboard](dashboard/screenshots/healthcare_noshow_dashboard.png)
+![Healthcare Appointment No-Show Dashboard](dashboard/screenshots/healthcare_noshow_dashboard.pdf)
 
 ## 1. Executive Summary
 Outpatient clinics lose significant physician capacity and operational revenue when patients miss scheduled appointments. In this end-to-end analytics project, I cleaned and analyzed **110,514 medical appointment records** using **Python (Pandas, NumPy)**, **MySQL**, and **Power BI** to uncover the primary behavioral, scheduling, and demographic drivers behind patient no-shows (**20.19% overall no-show rate**) and design data-backed scheduling interventions.
